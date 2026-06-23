@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ClearCut — Remove backgrounds instantly</title>
+<link rel="stylesheet" href="/static/style.css">
+<!-- Google AdSense: replace ca-pub-XXXXXXXXXXXXXXXX with your own Publisher ID after approval -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark"></span>
+    <span class="brand-name">ClearCut</span>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Remove image backgrounds instantly</h1>
+    <p class="sub">Upload a photo and get a clean, transparent PNG in seconds.</p>
+  </section>
+
+  <section class="workspace">
+
+    <div class="dropzone" id="dropzone">
+      <input type="file" id="fileInput" accept="image/png, image/jpeg, image/webp" hidden />
+      <div class="dropzone-inner">
+        <p class="dz-title">Drag an image here, or click to choose a file</p>
+        <p class="dz-sub">PNG, JPG, or WEBP — up to 12MB</p>
+      </div>
+    </div>
+
+    <div class="loading-area" id="loadingArea" hidden>
+      <div class="spinner"></div>
+      <p class="loading-label">Removing background…</p>
+    </div>
+
+    <div class="result-area" id="resultArea" hidden>
+      <div class="result-box checker">
+        <img id="resultImg" alt="Background removed" />
+      </div>
+      <div class="result-actions">
+        <button class="btn-ghost" id="resetBtn">Upload another image</button>
+        <button class="btn-primary" id="downloadBtn">Download PNG</button>
+      </div>
+    </div>
+
+    <p class="error-msg" id="errorMsg" hidden></p>
+
+  </section>
+</main>
+
+<footer class="footer">
+  <span>ClearCut — processed instantly, nothing stored</span>
+  <span> · </span>
+  <a href="/static/privacy.html" style="color:var(--text-dim);">Privacy policy</a>
+</footer>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
